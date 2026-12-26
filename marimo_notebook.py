@@ -5,13 +5,14 @@ app = marimo.App()
 
 
 @app.cell
-def _():
+async def _():
     import marimo as mo 
     import random
     import pandas as pd
     import sys 
     import urllib 
-
+    import micropip
+    await micropip.install("openpyxl")
     return mo, pd, random, sys, urllib
 
 
