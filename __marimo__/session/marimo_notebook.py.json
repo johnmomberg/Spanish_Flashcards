@@ -6,26 +6,13 @@
   },
   "cells": [
     {
-      "id": "078716a6-f15b-4497-a4c4-7af2c27cf361",
-      "code_hash": "080bc7aae87f252cdb3c91296944ab1f",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><marimo-ui-element object-id='MJUe-0' random-id='2495b669-f6e9-fae3-100c-1c3f3d3575d4'><marimo-dropdown data-initial-value='&#91;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eCategory: &#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;None&quot;,&quot;Parts of the Body&quot;,&quot;Clothing&quot;,&quot;Food&quot;,&quot;Furniture / House&quot;,&quot;Kitchen utensils &quot;,&quot;Weather &quot;,&quot;Animals &quot;,&quot;Travel, hotels, signs, public transit &quot;&#93;' data-allow-select-none='true' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='vblA-0' random-id='3b299a89-ddb7-dde4-55de-02253dfb3293'><marimo-dropdown data-initial-value='&#91;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eSubcategory: &#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;None&quot;&#93;' data-allow-select-none='true' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='PKri-0' random-id='c26f6da2-2c1c-1345-2f9d-ddba3134fb14'><marimo-dropdown data-initial-value='&#91;&quot;Show English&quot;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eFlashcard direction:&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;Show English&quot;,&quot;Show Spanish&quot;&#93;' data-allow-select-none='false' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='SFPL-0' random-id='0cfef0d8-40f6-45e6-bc74-f89c254b9774'><marimo-button data-initial-value='0' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eNext word&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-kind='&quot;neutral&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element><marimo-ui-element object-id='SFPL-1' random-id='bae9a743-fb2c-7174-19c0-2800444e6ad9'><marimo-button data-initial-value='0' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eShow answer&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-kind='&quot;neutral&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element><span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">0 / 146</span></span><span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Question: 'eye'</span></span><span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Answer: _____</span></span></div>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
       "id": "Hbol",
-      "code_hash": "4bde3b396aae39cf38b19bb3f1e2a7e5",
+      "code_hash": "1bc95bd96984101e9eba55d5f385fd42",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/plain": ""
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><marimo-ui-element object-id='vblA-0' random-id='740ea3aa-7e6b-7608-679a-5c3d16134e47'><marimo-dropdown data-initial-value='&#91;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eCategory: &#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;None&quot;,&quot;Food &amp; Restaurants&quot;,&quot;Transportation &amp; Public Transit&quot;,&quot;Directions, Navigation &amp; Signs&quot;,&quot;Hotels &amp; Accommodation&quot;,&quot;Shopping &amp; Money&quot;,&quot;Health &amp; Emergencies&quot;,&quot;Communication &amp; Social Interactions&quot;,&quot;Clothing &amp; Accessories&quot;,&quot;Places Around Town&quot;,&quot;Home &amp; Furniture&quot;,&quot;Kitchen &amp; Cooking&quot;,&quot;Weather &amp; Seasons&quot;,&quot;Parts of the Body&quot;,&quot;Daily Activities &amp; Routines&quot;,&quot;Time, Dates &amp; Numbers&quot;,&quot;Animals&quot;,&quot;Nature &amp; Geography&quot;,&quot;Tourism, Culture &amp; Entertainment&quot;,&quot;Driving &amp; Road Travel&quot;,&quot;Sports &amp; Fitness&quot;,&quot;Technology &amp; Electronics&quot;,&quot;School, Office &amp; Work&quot;,&quot;Materials &amp; Textures&quot;,&quot;Colors, Shapes &amp; Descriptions&quot;,&quot;Emotions &amp; Personality&quot;,&quot;Tools &amp; Hardware&quot;,&quot;Plants &amp; Gardening&quot;,&quot;Common Verbs &amp; Actions&quot;,&quot;Common Adjectives &amp; Descriptions&quot;&#93;' data-allow-select-none='true' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='bkHC-0' random-id='d7d04530-eb10-a04f-306b-40d54e8714cb'><marimo-dropdown data-initial-value='&#91;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eSubcategory: &#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;None&quot;,&quot;Restaurant vocabulary&quot;,&quot;Meals &amp; eating&quot;,&quot;Meat &amp; poultry&quot;,&quot;Fish &amp; seafood&quot;,&quot;Fruit&quot;,&quot;Vegetables&quot;,&quot;Dairy, grains &amp; pantry&quot;,&quot;Drinks &amp; desserts&quot;,&quot;Dietary needs &amp; food descriptions&quot;&#93;' data-allow-select-none='true' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='PKri-0' random-id='ab79fd20-0549-b0e3-65d8-01e26b5b5381'><marimo-dropdown data-initial-value='&#91;&quot;Show English&quot;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eFlashcard direction:&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;Show English&quot;,&quot;Show Spanish&quot;&#93;' data-allow-select-none='false' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='SFPL-0' random-id='48a7da62-fae0-c4a7-df19-c92153d6cdf6'><marimo-button data-initial-value='0' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eNext word&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-kind='&quot;neutral&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element><marimo-ui-element object-id='SFPL-1' random-id='96e21e4c-17be-f518-9ff9-607a104a88f2'><marimo-button data-initial-value='0' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eShow answer&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-kind='&quot;neutral&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element><span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">1 / 14</span></span><span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Question: 'beef'</span></span><span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Answer: 'la carne de ternera'</span></span></div>"
           }
         }
       ],
@@ -33,7 +20,7 @@
     },
     {
       "id": "MJUe",
-      "code_hash": "0deeb382ad0dc51d7d6c2833dea9f678",
+      "code_hash": "10155d2ca5f281b991566a8ff53ab62f",
       "outputs": [
         {
           "type": "data",
@@ -46,6 +33,19 @@
     },
     {
       "id": "vblA",
+      "code_hash": "003a27728e8749e105c1013d11a3dcbd",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
       "code_hash": "1e75ccba723b672a06890e2c4f52438b",
       "outputs": [
         {
@@ -59,7 +59,7 @@
     },
     {
       "id": "lEQa",
-      "code_hash": "fb4afb9d01f2752e086d926621ee4b32",
+      "code_hash": "74d082a3da575dc7b567097baff850c0",
       "outputs": [
         {
           "type": "data",
@@ -72,7 +72,7 @@
     },
     {
       "id": "PKri",
-      "code_hash": "05202e37a2d41f1dac2159c175b96ed7",
+      "code_hash": "492240d90c0b75ff87df47a1f3848315",
       "outputs": [
         {
           "type": "data",
@@ -85,7 +85,7 @@
     },
     {
       "id": "Xref",
-      "code_hash": "580cc0944063790a65f80ee4d280b56a",
+      "code_hash": "42b7e9f28de64c73cc1dda1f4e8cddbf",
       "outputs": [
         {
           "type": "data",
@@ -98,7 +98,7 @@
     },
     {
       "id": "SFPL",
-      "code_hash": "a19345b43e4cfa66e82727696bbcc2cc",
+      "code_hash": "7a11104998258f647e3513f1b0ecd978",
       "outputs": [
         {
           "type": "data",
@@ -111,7 +111,7 @@
     },
     {
       "id": "BYtC",
-      "code_hash": "b2a8d137f297b1e5abe24063beb7c1ce",
+      "code_hash": "c7885ef4aa0779409d3d20a775429945",
       "outputs": [
         {
           "type": "data",
@@ -124,25 +124,25 @@
     },
     {
       "id": "RGSE",
-      "code_hash": "5a22b5fd4a5122aee1a1224c3117ee80",
+      "code_hash": "7e901b44712c0d528e49b091991eec66",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "application/json": "[\"eye\", \"tongue\", \"mouth\", \"head\", \"forehead\", \"ear\", \"brain\", \"eyebrow\", \"neck\", \"hair (on head) \", \"nose\", \"face\", \"chin \", \"tooth\", \"breast\", \"chest\", \"stomach (organ)\", \"back\", \"heart\", \"lung\", \"waist\", \"rib\", \"belly\", \"elbow\", \"wrist\", \"fingernail\", \"shoulder\", \"bicep\", \"tricep\", \"hand\", \"hair (on arms?)\", \"arm\", \"finger\", \"thumb\", \"leg\", \"foot\", \"toe\", \"knee\", \"ankle\", \"hip\", \"buttocks\", \"heel\", \"thigh\", \"calf\", \"shin\", \"bone\", \"joint\", \"muscle\", \"organ\", \"skin\", \"body\", \"blood\", \"to hurt\", \"to break\", \"to sprain \", \"hair\", \"blonde\", \"brown-haired\", \"red-haired\", \"black-haired\", \"gray-haired\", \"curly\", \"straight (hair)\", \"wavy\", \"short (hair)\", \"long (hair)\", \"bald\", \"hairy\", \"body hair\", \"beard\", \"bearded\", \"tall\", \"short (height)\", \"thin\", \"fat\", \"muscular\", \"strong\", \"weak\", \"big / large\", \"small\", \"wide / broad\", \"narrow\", \"young\", \"old / elderly\", \"beautiful / handsome\", \"ugly\", \"pale\", \"tanned\", \"freckled\", \"wrinkled\", \"smooth\", \"rough\", \"hairy (body)\", \"shirt (collared)\", \"T-shirt\", \"long-sleeved shirt\", \"short-sleeved shirt\", \"sweater\", \"sweatshirt\", \"hoodie\", \"coat\", \"jacket\", \"raincoat\", \"pants / trousers\", \"jeans\", \"shorts\", \"skirt\", \"leggings\", \"sweatpants\", \"underwear / underpants\", \"belt\", \"shoe\", \"sneakers / athletic shoes\", \"boot\", \"sock \", \"hat\", \"cap\", \"gloves\", \"mitten\", \"scarf\", \"glasses / eyeglasses\", \"backpack\", \"umbrella\", \"pocket\", \"wallet\", \"watch\", \"bracelet\", \"necklace\", \"ring\", \"handbag / purse\", \"zipper\", \"to wear\", \"to put on (oneself)\", \"to take off (oneself)\", \"to get dressed\", \"to get undressed\", \"big / large \", \"small\", \"tight\", \"loose\", \"baggy\", \"long\", \"short\", \"new\", \"old\", \"clean\", \"dirty\"]"
+            "application/json": "[\"meat\", \"beef\", \"pork\", \"lamb\", \"chicken\", \"turkey\", \"duck\", \"ham\", \"cured ham\", \"sausage\", \"chorizo\", \"bacon\", \"meatball\", \"steak\", \"minced meat\"]"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "c6c0a3c1-4d0e-412e-bb5b-409913ce5138",
-      "code_hash": "dcb3cc725787ecbf5ce7e1d2adc004f0",
+      "id": "Kclp",
+      "code_hash": "473ff5da61e6f41dcebe8045b2783ee1",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "application/json": "[\"el ojo \", \"la lengua\", \"la boca\", \"la cabeza \", \"la frente \", \"la oreja\", \"el cerebro\", \"la ceja\", \"el cuello\", \"el pelo \", \"la nariz\", \"la cara\", \"el mentOn\", \"el diente\", \"el seno\", \"el pecho \", \"el estOmago\", \"la espalda\", \"el corazOn\", \"el pulmOn\", \"la cintura\", \"la costilla \", \"la barriga\", \"el codo \", \"la muNeca\", \"la u\\u00f1a\", \"el hombro \", \"el mollero\", \"el trIceps\", \"la mano\", \"el vello\", \"el brazo \", \"el dedo\", \"el pulgar\", \"la pierna\", \"el pie\", \"el dedo del pie\", \"la rodilla\", \"el tobillo\", \"la cadera\", \"las nalgas\", \"el talOn\", \"el muslo\", \"la pantorilla\", \"la espinilla\", \"el hueso\", \"la articulaciOn\", \"el mUsculo\", \"el Organo\", \"la piel\", \"el cuerpo\", \"la sangre \", \"doler\", \"romper\", \"torcer\", \"el pelo\", \"rubio / rubia\", \"casta\\u00f1o / casta\\u00f1a\", \"pelirrojo / pelirroja\", \"de pelo negro\", \"canoso / canosa\", \"rizado / rizada\", \"liso / lisa\", \"ondulado / ondulada\", \"corto / corta\", \"largo / larga\", \"calvo / calva\", \"peludo / peluda\", \"el vello\", \"la barba\", \"barbudo / barbuda\", \"alto / alta\", \"bajo / baja\", \"delgado / delgada\", \"gordo / gorda\", \"musculoso / musculosa\", \"fuerte\", \"d\\u00e9bil\", \"grande\", \"peque\\u00f1o / peque\\u00f1a\", \"ancho / ancha\", \"estrecho / estrecha\", \"joven\", \"viejo / vieja\", \"guapo / guapa\", \"feo / fea\", \"p\\u00e1lido / p\\u00e1lida\", \"bronceado / bronceada\", \"pecoso / pecosa\", \"arrugado / arrugada\", \"suave\", \"\\u00e1spero / \\u00e1spera\", \"velludo / velluda\", \"la camisa\", \"la camiseta\", \"la camisa de manga larga\", \"la camisa de manga corta\", \"el su\\u00e9ter\", \"la sudadera\", \"la sudadera con capucha\", \"el abrigo\", \"la chaqueta\", \"el impermeable\", \"el pantal\\u00f3n\", \"los jeans / los vaqueros\", \"los pantalones cortos\", \"la falda\", \"las mallas / los leggings\", \"los pantalones deportivos\", \"los calzoncillos\", \"el cintur\\u00f3n\", \"el zapato\", \"los tenis / las zapatillas deportivas\", \"la bota\", \"el calcet\\u00edn\", \"el sombrero\", \"la gorra\", \"los guantes\", \"la manopla\", \"la bufanda\", \"las gafas / los anteojos\", \"la mochila\", \"el paraguas\", \"el bolsillo\", \"la cartera\", \"el reloj\", \"la pulsera\", \"el collar\", \"el anillo\", \"el bolso\", \"la cremallera\", \"llevar\", \"ponerse\", \"quitarse\", \"vestirse\", \"desvestirse\", \"grande\", \"peque\\u00f1o / peque\\u00f1a\", \"ajustado / ajustada\", \"holgado / holgada\", \"ancho / ancha\", \"largo / larga\", \"corto / corta\", \"nuevo / nueva\", \"viejo / vieja\", \"limpio / limpia\", \"sucio / sucia\"]"
+            "application/json": "[\"la carne\", \"la carne de ternera\", \"la carne de cerdo\", \"el cordero\", \"el pollo\", \"el pavo\", \"el pato\", \"el jam\\u00f3n\", \"el jam\\u00f3n curado\", \"la salchicha\", \"el chorizo\", \"el beicon\", \"la alb\\u00f3ndiga\", \"el filete\", \"la carne picada\"]"
           }
         }
       ],

@@ -46,7 +46,6 @@ async def _():
     if sys.platform == "emscripten": 
         import micropip
         await micropip.install("openpyxl") 
-
     return mo, pd, random, sys, urllib
 
 
@@ -112,7 +111,6 @@ def _(mo, pd, sys, urllib):
     )
 
 
-
     return category, df, load_words
 
 
@@ -138,7 +136,6 @@ def _(category, load_words, subcategory):
         category=category.value,
         subcategory=subcategory.value 
     )
-
     return english, spanish
 
 
@@ -150,7 +147,6 @@ def _(mo):
         value="Show English",
         label="Flashcard direction:"
     )
-
     return (direction,)
 
 
@@ -163,7 +159,6 @@ def _(direction, english, spanish):
     elif direction.value == "Show English": 
         shown_values = english 
         guess_values = spanish 
-
     return guess_values, shown_values
 
 
@@ -190,7 +185,6 @@ def _(mo, random, shown_values):
         label="Show answer",
         on_click=lambda _: set_show_answer(True)
     )
-
     return get_show_answer, next_word, show_answer
 
 
@@ -213,7 +207,6 @@ def _(get_show_answer, guess_values, mo, next_word, shown_values):
     else:
         guess_word = mo.md("Answer: _____")
 
-
     return guess_word, i, shown_word
 
 
@@ -222,7 +215,6 @@ def _(shown_values):
     # Print all shown values (for testing purposes) 
 
     shown_values 
-
     return
 
 
@@ -231,7 +223,6 @@ def _(guess_values):
     # Print array of answers (for testing purposes) 
 
     guess_values 
-
     return
 
 
