@@ -6,8 +6,21 @@
   },
   "cells": [
     {
+      "id": "078716a6-f15b-4497-a4c4-7af2c27cf361",
+      "code_hash": "080bc7aae87f252cdb3c91296944ab1f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><marimo-ui-element object-id='MJUe-0' random-id='2495b669-f6e9-fae3-100c-1c3f3d3575d4'><marimo-dropdown data-initial-value='&#91;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eCategory: &#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;None&quot;,&quot;Parts of the Body&quot;,&quot;Clothing&quot;,&quot;Food&quot;,&quot;Furniture / House&quot;,&quot;Kitchen utensils &quot;,&quot;Weather &quot;,&quot;Animals &quot;,&quot;Travel, hotels, signs, public transit &quot;&#93;' data-allow-select-none='true' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='vblA-0' random-id='3b299a89-ddb7-dde4-55de-02253dfb3293'><marimo-dropdown data-initial-value='&#91;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eSubcategory: &#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;None&quot;&#93;' data-allow-select-none='true' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='PKri-0' random-id='c26f6da2-2c1c-1345-2f9d-ddba3134fb14'><marimo-dropdown data-initial-value='&#91;&quot;Show English&quot;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eFlashcard direction:&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;Show English&quot;,&quot;Show Spanish&quot;&#93;' data-allow-select-none='false' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='SFPL-0' random-id='0cfef0d8-40f6-45e6-bc74-f89c254b9774'><marimo-button data-initial-value='0' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eNext word&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-kind='&quot;neutral&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element><marimo-ui-element object-id='SFPL-1' random-id='bae9a743-fb2c-7174-19c0-2800444e6ad9'><marimo-button data-initial-value='0' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eShow answer&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-kind='&quot;neutral&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element><span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">0 / 146</span></span><span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Question: 'eye'</span></span><span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Answer: _____</span></span></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
       "id": "Hbol",
-      "code_hash": "02402d6106b9e42a311ad258e5d2f6a6",
+      "code_hash": "4bde3b396aae39cf38b19bb3f1e2a7e5",
       "outputs": [
         {
           "type": "data",
@@ -20,7 +33,7 @@
     },
     {
       "id": "MJUe",
-      "code_hash": "7ab6d5f2ee36665adaff0acb93547b7e",
+      "code_hash": "0deeb382ad0dc51d7d6c2833dea9f678",
       "outputs": [
         {
           "type": "data",
@@ -33,20 +46,7 @@
     },
     {
       "id": "vblA",
-      "code_hash": "1e8f75e75e0615c9656a8f493cf4a5b8",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "bkHC",
-      "code_hash": "ce2db0c21e45be39582243801210cf69",
+      "code_hash": "1e75ccba723b672a06890e2c4f52438b",
       "outputs": [
         {
           "type": "data",
@@ -59,7 +59,7 @@
     },
     {
       "id": "lEQa",
-      "code_hash": "e38ba5031240ccbcfba14eb17c9df7f3",
+      "code_hash": "fb4afb9d01f2752e086d926621ee4b32",
       "outputs": [
         {
           "type": "data",
@@ -72,7 +72,7 @@
     },
     {
       "id": "PKri",
-      "code_hash": "9d2e09977fc49e4abb0116f2191b9421",
+      "code_hash": "05202e37a2d41f1dac2159c175b96ed7",
       "outputs": [
         {
           "type": "data",
@@ -85,7 +85,7 @@
     },
     {
       "id": "Xref",
-      "code_hash": "a2d51b0648814178a2c6ad7327bc0f55",
+      "code_hash": "580cc0944063790a65f80ee4d280b56a",
       "outputs": [
         {
           "type": "data",
@@ -98,7 +98,7 @@
     },
     {
       "id": "SFPL",
-      "code_hash": "fd0d96503a3206363beae4690bd3dee2",
+      "code_hash": "a19345b43e4cfa66e82727696bbcc2cc",
       "outputs": [
         {
           "type": "data",
@@ -111,12 +111,12 @@
     },
     {
       "id": "BYtC",
-      "code_hash": "1f3c585dfd934866d6db608534006835",
+      "code_hash": "b2a8d137f297b1e5abe24063beb7c1ce",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><marimo-ui-element object-id='MJUe-0' random-id='8983b4bb-b300-8a39-1afb-9a7e6ff9f6ea'><marimo-dropdown data-initial-value='&#91;&quot;Parts of the Body&quot;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eCategory: &#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;Parts of the Body&quot;,&quot;Clothing&quot;,&quot;Food&quot;,&quot;Furniture / House&quot;,&quot;Kitchen utensils &quot;,&quot;Weather &quot;,&quot;Animals &quot;,&quot;Travel, hotels, signs, public transit &quot;,&quot;None&quot;&#93;' data-allow-select-none='false' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='bkHC-0' random-id='c76d3524-9b4a-c283-9955-ec7dc491d2c7'><marimo-dropdown data-initial-value='&#91;&quot;Head and Face&quot;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eSubcategory: &#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;Head and Face&quot;,&quot;Torso&quot;,&quot;Arm&quot;,&quot;Leg&quot;,&quot;Misc&quot;,&quot;None&quot;&#93;' data-allow-select-none='false' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='PKri-0' random-id='7fd21a14-8917-7962-a1e0-d00b899c1706'><marimo-dropdown data-initial-value='&#91;&quot;Show English&quot;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eFlashcard direction:&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;Show English&quot;,&quot;Show Spanish&quot;&#93;' data-allow-select-none='false' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='SFPL-0' random-id='101f42e4-beb8-d946-8d3c-90d550756bf5'><marimo-button data-initial-value='0' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eNext word&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-kind='&quot;neutral&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element><marimo-ui-element object-id='SFPL-1' random-id='d4f748c1-a814-33e4-16b1-9a071a060b62'><marimo-button data-initial-value='0' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eShow answer&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-kind='&quot;neutral&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element><span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">6 / 13</span></span><span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Question: 'brain'</span></span><span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Answer: 'el cerebro'</span></span></div>"
+            "text/plain": ""
           }
         }
       ],
@@ -124,12 +124,25 @@
     },
     {
       "id": "RGSE",
-      "code_hash": "17efe6749a398af3a381798894d35976",
+      "code_hash": "5a22b5fd4a5122aee1a1224c3117ee80",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "application/json": "[\"eye\", \"tongue\", \"mouth\", \"head\", \"forehead\", \"ear\", \"brain\", \"eyebrow\", \"neck\", \"hair (on head) \", \"nose\", \"face\", \"chin \", \"tooth\"]"
+            "application/json": "[\"eye\", \"tongue\", \"mouth\", \"head\", \"forehead\", \"ear\", \"brain\", \"eyebrow\", \"neck\", \"hair (on head) \", \"nose\", \"face\", \"chin \", \"tooth\", \"breast\", \"chest\", \"stomach (organ)\", \"back\", \"heart\", \"lung\", \"waist\", \"rib\", \"belly\", \"elbow\", \"wrist\", \"fingernail\", \"shoulder\", \"bicep\", \"tricep\", \"hand\", \"hair (on arms?)\", \"arm\", \"finger\", \"thumb\", \"leg\", \"foot\", \"toe\", \"knee\", \"ankle\", \"hip\", \"buttocks\", \"heel\", \"thigh\", \"calf\", \"shin\", \"bone\", \"joint\", \"muscle\", \"organ\", \"skin\", \"body\", \"blood\", \"to hurt\", \"to break\", \"to sprain \", \"hair\", \"blonde\", \"brown-haired\", \"red-haired\", \"black-haired\", \"gray-haired\", \"curly\", \"straight (hair)\", \"wavy\", \"short (hair)\", \"long (hair)\", \"bald\", \"hairy\", \"body hair\", \"beard\", \"bearded\", \"tall\", \"short (height)\", \"thin\", \"fat\", \"muscular\", \"strong\", \"weak\", \"big / large\", \"small\", \"wide / broad\", \"narrow\", \"young\", \"old / elderly\", \"beautiful / handsome\", \"ugly\", \"pale\", \"tanned\", \"freckled\", \"wrinkled\", \"smooth\", \"rough\", \"hairy (body)\", \"shirt (collared)\", \"T-shirt\", \"long-sleeved shirt\", \"short-sleeved shirt\", \"sweater\", \"sweatshirt\", \"hoodie\", \"coat\", \"jacket\", \"raincoat\", \"pants / trousers\", \"jeans\", \"shorts\", \"skirt\", \"leggings\", \"sweatpants\", \"underwear / underpants\", \"belt\", \"shoe\", \"sneakers / athletic shoes\", \"boot\", \"sock \", \"hat\", \"cap\", \"gloves\", \"mitten\", \"scarf\", \"glasses / eyeglasses\", \"backpack\", \"umbrella\", \"pocket\", \"wallet\", \"watch\", \"bracelet\", \"necklace\", \"ring\", \"handbag / purse\", \"zipper\", \"to wear\", \"to put on (oneself)\", \"to take off (oneself)\", \"to get dressed\", \"to get undressed\", \"big / large \", \"small\", \"tight\", \"loose\", \"baggy\", \"long\", \"short\", \"new\", \"old\", \"clean\", \"dirty\"]"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "c6c0a3c1-4d0e-412e-bb5b-409913ce5138",
+      "code_hash": "dcb3cc725787ecbf5ce7e1d2adc004f0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[\"el ojo \", \"la lengua\", \"la boca\", \"la cabeza \", \"la frente \", \"la oreja\", \"el cerebro\", \"la ceja\", \"el cuello\", \"el pelo \", \"la nariz\", \"la cara\", \"el mentOn\", \"el diente\", \"el seno\", \"el pecho \", \"el estOmago\", \"la espalda\", \"el corazOn\", \"el pulmOn\", \"la cintura\", \"la costilla \", \"la barriga\", \"el codo \", \"la muNeca\", \"la u\\u00f1a\", \"el hombro \", \"el mollero\", \"el trIceps\", \"la mano\", \"el vello\", \"el brazo \", \"el dedo\", \"el pulgar\", \"la pierna\", \"el pie\", \"el dedo del pie\", \"la rodilla\", \"el tobillo\", \"la cadera\", \"las nalgas\", \"el talOn\", \"el muslo\", \"la pantorilla\", \"la espinilla\", \"el hueso\", \"la articulaciOn\", \"el mUsculo\", \"el Organo\", \"la piel\", \"el cuerpo\", \"la sangre \", \"doler\", \"romper\", \"torcer\", \"el pelo\", \"rubio / rubia\", \"casta\\u00f1o / casta\\u00f1a\", \"pelirrojo / pelirroja\", \"de pelo negro\", \"canoso / canosa\", \"rizado / rizada\", \"liso / lisa\", \"ondulado / ondulada\", \"corto / corta\", \"largo / larga\", \"calvo / calva\", \"peludo / peluda\", \"el vello\", \"la barba\", \"barbudo / barbuda\", \"alto / alta\", \"bajo / baja\", \"delgado / delgada\", \"gordo / gorda\", \"musculoso / musculosa\", \"fuerte\", \"d\\u00e9bil\", \"grande\", \"peque\\u00f1o / peque\\u00f1a\", \"ancho / ancha\", \"estrecho / estrecha\", \"joven\", \"viejo / vieja\", \"guapo / guapa\", \"feo / fea\", \"p\\u00e1lido / p\\u00e1lida\", \"bronceado / bronceada\", \"pecoso / pecosa\", \"arrugado / arrugada\", \"suave\", \"\\u00e1spero / \\u00e1spera\", \"velludo / velluda\", \"la camisa\", \"la camiseta\", \"la camisa de manga larga\", \"la camisa de manga corta\", \"el su\\u00e9ter\", \"la sudadera\", \"la sudadera con capucha\", \"el abrigo\", \"la chaqueta\", \"el impermeable\", \"el pantal\\u00f3n\", \"los jeans / los vaqueros\", \"los pantalones cortos\", \"la falda\", \"las mallas / los leggings\", \"los pantalones deportivos\", \"los calzoncillos\", \"el cintur\\u00f3n\", \"el zapato\", \"los tenis / las zapatillas deportivas\", \"la bota\", \"el calcet\\u00edn\", \"el sombrero\", \"la gorra\", \"los guantes\", \"la manopla\", \"la bufanda\", \"las gafas / los anteojos\", \"la mochila\", \"el paraguas\", \"el bolsillo\", \"la cartera\", \"el reloj\", \"la pulsera\", \"el collar\", \"el anillo\", \"el bolso\", \"la cremallera\", \"llevar\", \"ponerse\", \"quitarse\", \"vestirse\", \"desvestirse\", \"grande\", \"peque\\u00f1o / peque\\u00f1a\", \"ajustado / ajustada\", \"holgado / holgada\", \"ancho / ancha\", \"largo / larga\", \"corto / corta\", \"nuevo / nueva\", \"viejo / vieja\", \"limpio / limpia\", \"sucio / sucia\"]"
           }
         }
       ],
