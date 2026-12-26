@@ -20,7 +20,7 @@ def _(mo, pd, sys, urllib):
 
 
 
-    path = mo.notebook_location() / "spanish_words.xlsx"
+    path = mo.notebook_location() / "public" / "spanish_words.xlsx"
 
     if sys.platform == "emscripten":
         # Running in WebAssembly - need to fetch the file first
@@ -30,6 +30,9 @@ def _(mo, pd, sys, urllib):
     else:
         # Running locally
         df = pd.read_excel(str(path))
+
+
+
 
 
     # Load english and spanish words that match a category/subcategory from the spreadsheet 
