@@ -9,17 +9,28 @@ def _():
     import marimo as mo 
     import random
     import pandas as pd
+    import sys 
+    import urllib 
 
-
-    return mo, pd, random
+    return mo, pd, random, sys, urllib
 
 
 @app.cell
-def _(mo, pd):
+def _(mo, pd, sys, urllib):
 
 
-    file_path="spanish_words.xlsx" 
-    df = pd.read_excel(file_path)
+
+    path = mo.notebook_location() / "spanish_words.xlsx"
+
+    if sys.platform == "emscripten":
+        # Running in WebAssembly - need to fetch the file first
+        local_path = "/tmp/spanish_words.xlsx"
+        urllib.request.urlretrieve(str(path), local_path)
+        df = pd.read_excel(local_path)
+    else:
+        # Running locally
+        df = pd.read_excel(str(path))
+
 
     # Load english and spanish words that match a category/subcategory from the spreadsheet 
     def load_words(
@@ -64,7 +75,6 @@ def _(mo, pd):
 
 
 
-
     return category, df, load_words
 
 
@@ -77,7 +87,6 @@ def _(category, df):
         .unique()
         .tolist()
     ) + [None]
-
     return (subcategories,)
 
 
@@ -99,7 +108,6 @@ def _(category, load_words, subcategory):
         category=category.value,
         subcategory=subcategory.value 
     )
-
     return english, spanish
 
 
@@ -113,7 +121,6 @@ def _(mo):
         label="Flashcard direction:"
     )
 
-
     return (direction,)
 
 
@@ -125,7 +132,6 @@ def _(direction, english, spanish):
     elif direction.value == "Show English": 
         shown_values = english 
         guess_values = spanish 
-
     return guess_values, shown_values
 
 
@@ -194,14 +200,12 @@ def _(
         guess_word, 
     ])
 
-
     return
 
 
 @app.cell
 def _(shown_values):
     shown_values 
-
     return
 
 
