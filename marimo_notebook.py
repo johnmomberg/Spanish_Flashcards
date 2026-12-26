@@ -11,8 +11,11 @@ async def _():
     import pandas as pd
     import sys 
     import urllib 
-    import micropip
-    await micropip.install("openpyxl")
+
+    if sys.platform == "emscripten": 
+        import micropip
+        await micropip.install("openpyxl") 
+
     return mo, pd, random, sys, urllib
 
 
@@ -21,18 +24,14 @@ def _(mo, pd, sys, urllib):
 
 
 
-    path = mo.notebook_location() / "public" / "spanish_words.xlsx"
 
     if sys.platform == "emscripten":
-        # Running in WebAssembly - need to fetch the file first
+        raw_url = "https://raw.githubusercontent.com/johnmomberg/Spanish_Flashcards/main/public/spanish_words.xlsx"
         local_path = "/tmp/spanish_words.xlsx"
-        urllib.request.urlretrieve(str(path), local_path)
-        df = pd.read_excel(local_path)
+        urllib.request.urlretrieve(raw_url, local_path)
+        df = pd.read_excel(local_path, engine="openpyxl")
     else:
-        # Running locally
-        df = pd.read_excel(str(path))
-
-
+        df = pd.read_excel(str(mo.notebook_location() / "public" / "spanish_words.xlsx"), engine="openpyxl")
 
 
 
