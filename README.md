@@ -1,1 +1,3 @@
-https://marimo.app/github.com/johnmomberg/Spanish_Flashcards/blob/main/marimo_notebook.py
+Load here: https://marimo.app/github.com/johnmomberg/Spanish_Flashcards/blob/main/marimo_notebook.py
+
+Goal: create something that lets me review flashcards on my phone instead of wasting hours of my day on reddit and youtube. This app makes it so you just have to paste the words into a spreadsheet on my laptop, which is very quick and easy, and then the notebook gives you a random item from that spreadsheet. I could have made a Quizlet but making a quizlet takes forever because you have to manually type in each flashcard one at a time and it takes forever. I have not put too much thought into what words are on my spreadsheet at this point - so far, I've just copied them from lists I saw online. 
